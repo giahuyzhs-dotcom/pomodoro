@@ -253,30 +253,9 @@
     </dialog>
 
     <div class="card music-box">
-  <div class="section-title"><span>Nhạc nền Lo-fi (4 bài)</span></div>
-  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0;">
-    <button type="button" onclick="phatNhacLofi('audio/track1.mp3', 'Bài 1')">Bài 1</button>
-    <button type="button" onclick="phatNhacLofi('audio/track2.mp3', 'Bài 2')">Bài 2</button>
-    <button type="button" onclick="phatNhacLofi('audio/track3.mp3', 'Bài 3')">Bài 3</button>
-    <button type="button" onclick="phatNhacLofi('audio/track4.mp3', 'Bài 4')">Bài 4</button>
-  </div>
-  <audio id="lofiAudioPlayer" controls loop style="width: 100%;"></audio>
-  <p id="lofiAudioStatus" class="meta" style="margin-top: 8px;">Chọn 1 trong 4 bài để bắt đầu nghe.</p>
+  <div class="section-title"><span>Nhạc nền YouTube (Tùy chọn)</span></div>
+  <iframe src="https://www.youtube.com/embed/9kzE8isXlQY?rel=0" title="Lo-fi Beats" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-
-<script>
-  function phatNhacLofi(duongDan, tenBai) {
-    const audio = document.getElementById("lofiAudioPlayer");
-    const status = document.getElementById("lofiAudioStatus");
-    audio.src = duongDan;
-    audio.load();
-    audio.play().then(() => {
-      status.textContent = "Đang phát: " + tenBai;
-    }).catch(() => {
-      status.textContent = "Đã chọn " + tenBai + " — bấm Play trên trình phát.";
-    });
-  }
-</script>
 
   <!-- Video đen vô thanh dài 1 giây giữ màn hình sáng -->
   <video id="wakeVideo" title="Giữ màn hình sáng" playsinline muted loop aria-hidden="true" tabindex="-1">
